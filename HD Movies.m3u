@@ -1,6 +1,6 @@
 
 [{
-  "logo": "#EXTINF:-1 tvg-id="IreenTV Music" tvg-logo="https://i.ibb.co.com/WvNYSyHf/ireen-TV-Music.png" group-title="Music", IreenTV Music",
+  "logo": "https://i.ibb.co.com/WvNYSyHf/ireen-TV-Music.png",
   "name": "IreenTV Music",
   "link": "https://playout.vidiyo.com/api/v1/streams/9141021324cdecbf3d25c2e3cda6fc08b568847f878fa8dfcade437bcee65f4d/master.m3u8"
 },
