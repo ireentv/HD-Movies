@@ -1,5 +1,10 @@
 
 [{
+  "logo": "#EXTINF:-1 tvg-id="IreenTV Music" tvg-logo="https://i.ibb.co.com/WvNYSyHf/ireen-TV-Music.png" group-title="Music", IreenTV Music",
+  "name": "IreenTV Music",
+  "link": "https://playout.vidiyo.com/api/v1/streams/9141021324cdecbf3d25c2e3cda6fc08b568847f878fa8dfcade437bcee65f4d/master.m3u8"
+},
+{
   "logo": "https://qqcdnpictest.mxplay.com/pic/816e06add5f7ae65d996d3ec15cebe0c/en/16x9/984x555/d5469eb2a9dfea70dc98fdfc42d7dbc6_1920x1080_badged_1757998823087.jpg",
   "name": "Marjaavaan",
   "link": "https://d3sgzbosmwirao.cloudfront.net/video/e5a162513f0e95c0c0e6e8155fc0db59feb3aaae428f345cc12eb79ca50a9942/1/hls/h264_high.m3u8"
